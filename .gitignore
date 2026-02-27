@@ -1,0 +1,27 @@
+# Pliki generowane przez CMake
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+
+# Pliki IDE
+.vscode/
+
+# Pliki binarne i obiekty
+*.elf
+*.bin
+*.hex
+*.obj
+*.o
+*.map
+*.pdb
+*.log
+
+# Pliki tymczasowe
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swd
